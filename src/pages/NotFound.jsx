@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import useMeta from '../hooks/useMeta'
 
 export default function NotFound() {
-  useMeta({ title: 'Page Not Found - Greenwood Finlore', canonical: null, robots: 'noindex, follow' })
+  useMeta({ title: 'Page Not Found - Evitrap', canonical: null, robots: 'noindex, follow' })
 
   return (
     <section className="centered-page">
@@ -14,7 +14,7 @@ export default function NotFound() {
           growing.
         </p>
         <div style={{ display: 'flex', gap: 14, justifyContent: 'center', flexWrap: 'wrap' }}>
-          <Link className="btn btn--evergreen" to="/">
+          <Link className="btn btn--teal" to="/">
             Back to home
           </Link>
         </div>

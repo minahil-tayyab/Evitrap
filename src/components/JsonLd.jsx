@@ -47,13 +47,13 @@ export function SoftwareApplicationJsonLd() {
     name: SITE_NAME,
     url: SITE_URL,
     description:
-      'Greenwood Finlore is an AI powered trading platform for Bitcoin, Ethereum and 300+ markets, available in Australia.',
+      'Evitrap is an AI powered trading platform for Bitcoin, Ethereum and 300+ markets, available worldwide.',
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'Web',
     offers: {
       '@type': 'Offer',
       price: '0',
-      priceCurrency: 'AUD',
+      priceCurrency: 'USD',
       description: 'Free registration',
     },
   }

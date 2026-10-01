@@ -7,10 +7,10 @@ import { SITE_URL, ABOUT_PAGE } from '../data/content'
 
 export default function AboutUs() {
   useMeta({
-    title: 'About Greenwood Finlore - Our Story, Mission and Values',
+    title: 'About Evitrap - Our Story, Mission and Values',
     description:
-      'Learn about Greenwood Finlore: an AI powered trading platform grown in Melbourne with bank grade security. Join Australian investors today.',
-    keywords: 'about Greenwood Finlore, crypto trading platform, AI trading company Australia, Greenwood Finlore story',
+      'Learn about Evitrap: an AI powered trading platform built by traders with bank grade security. Join investors worldwide today.',
+    keywords: 'about Evitrap, crypto trading platform, AI trading company, Evitrap story',
     canonical: `${SITE_URL}about-us`,
   })
 
@@ -19,9 +19,9 @@ export default function AboutUs() {
       <BreadcrumbJsonLd items={[{ name: 'About Us', slug: 'about-us' }]} />
       <section className="page-hero">
         <div className="container">
-          <h1 data-reveal>About Greenwood Finlore</h1>
+          <h1 data-reveal>About Evitrap</h1>
           <p data-reveal>
-            We built Greenwood Finlore to make world-class investing simple, secure and always
+            We built Evitrap to make world-class investing simple, secure and always
             growing. Powered by an AI engine, protected by bank-grade security.
           </p>
         </div>
@@ -89,10 +89,10 @@ export default function AboutUs() {
       </section>
 
       {/* What sets us apart */}
-      <section className="section section--evergreen">
+      <section className="section section--teal">
         <div className="container">
           <div className="section-head">
-            <span className="kicker kicker--gold" data-reveal>
+            <span className="kicker kicker--bronze" data-reveal>
               {ABOUT_PAGE.difference.kicker}
             </span>
             <h2 data-reveal>{ABOUT_PAGE.difference.title}</h2>
@@ -106,7 +106,7 @@ export default function AboutUs() {
                 data-reveal
                 style={{ transitionDelay: `${i * 80}ms` }}
               >
-                <span className="step__num step__num--gold">0{i + 1}</span>
+                <span className="step__num step__num--bronze">0{i + 1}</span>
                 <h3>{item.title}</h3>
                 <p>{item.text}</p>
               </div>

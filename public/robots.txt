@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://greenwoodfinlore-au.com/sitemap.xml
+Sitemap: https://evitrapai.net/sitemap.xml

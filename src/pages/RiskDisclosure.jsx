@@ -6,10 +6,10 @@ import { SITE_URL, SUPPORT_EMAIL } from '../data/content'
 
 export default function RiskDisclosure() {
   useMeta({
-    title: 'Risk Disclosure - Greenwood Finlore',
+    title: 'Risk Disclosure - Evitrap',
     description:
-      'Read the Greenwood Finlore Risk Disclosure covering the substantial risks of trading cryptocurrencies, forex and CFDs.',
-    keywords: 'Greenwood Finlore risk disclosure, crypto trading risks Australia',
+      'Read the Evitrap Risk Disclosure covering the substantial risks of trading cryptocurrencies, forex and CFDs.',
+    keywords: 'Evitrap risk disclosure, crypto trading risks',
     canonical: `${SITE_URL}risk-disclosure`,
   })
 
@@ -54,7 +54,7 @@ export default function RiskDisclosure() {
 
       <h2>6. No Investment Advice</h2>
       <p>
-        Greenwood Finlore is not a financial services firm and is not authorised to provide
+        Evitrap is not a financial services firm and is not authorised to provide
         financial advice. Nothing on this website constitutes a recommendation to buy, sell or
         hold any asset. Consult an independent licensed advisor before making investment
         decisions.

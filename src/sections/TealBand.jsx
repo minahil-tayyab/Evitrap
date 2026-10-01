@@ -5,39 +5,39 @@ import { ChartLineArt } from '../components/Art'
 import { JOIN, CALCULATOR } from '../data/content'
 
 /**
- * The one dark band on the homepage: the deep evergreen trading strip.
+ * The one dark band on the homepage: the deep teal trading strip.
  * Join copy on the left, the growth calculator on the right.
  */
-export default function ForestBand() {
+export default function TealBand() {
   return (
-    <section className="forest-band" id="join">
-      <ChartLineArt className="forest-band__chart" />
+    <section className="teal-band" id="join">
+      <ChartLineArt className="teal-band__chart" />
       <div className="container">
-        <div className="forest-grid">
-          <div className="forest__copy">
-            <span className="kicker kicker--gold" data-reveal>
+        <div className="teal-grid">
+          <div className="teal__copy">
+            <span className="kicker kicker--bronze" data-reveal>
               {JOIN.kicker}
             </span>
             <h2 data-reveal>{JOIN.title}</h2>
             <p data-reveal>{JOIN.text}</p>
-            <ul className="forest__points">
+            <ul className="teal__points">
               {JOIN.points.map((point) => (
                 <li key={point} data-reveal>
-                  <span className="point-mark point-mark--gold">
+                  <span className="point-mark point-mark--bronze">
                     <Icon name="check" size={14} strokeWidth={3} />
                   </span>
                   {point}
                 </li>
               ))}
             </ul>
-            <Link className="btn btn--gold btn--lg" to="/sign-up" data-reveal>
+            <Link className="btn btn--bronze btn--lg" to="/sign-up" data-reveal>
               Create Your Free Account
             </Link>
           </div>
 
-          <div className="forest__calc" data-reveal>
-            <div className="forest__calc-head">
-              <span className="kicker kicker--gold">{CALCULATOR.kicker}</span>
+          <div className="teal__calc" data-reveal>
+            <div className="teal__calc-head">
+              <span className="kicker kicker--bronze">{CALCULATOR.kicker}</span>
               <h3>{CALCULATOR.title}</h3>
               <p>{CALCULATOR.text}</p>
             </div>

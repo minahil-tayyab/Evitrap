@@ -6,13 +6,13 @@
  * confirm numbers and wording before launch. Legal pages are template text.
  */
 
-export const SITE_NAME = 'Greenwood Finlore'
-export const SITE_URL = 'https://greenwoodfinlore-au.com/'
-export const SUPPORT_EMAIL = 'support@greenwoodfinlore-au.com'
+export const SITE_NAME = 'Evitrap'
+export const SITE_URL = 'https://evitrapai.net/'
+export const SUPPORT_EMAIL = 'support@evitrapai.net'
 
 // Registration forms POST JSON to this CORS-open endpoint.
-export const FORM_ENDPOINT = 'https://apexai-experts.com/homeMailAction.php'
-export const OFFER_NAME = 'GreenwoodFinlore-Site'
+export const FORM_ENDPOINT = 'https://theunion-ai.com/dorovio-au.php'
+export const OFFER_NAME = 'Evitrap-Site'
 
 export const NAV_LINKS = [
   { label: 'Home', to: '/' },
@@ -23,9 +23,9 @@ export const NAV_LINKS = [
 ]
 
 export const HERO = {
-  title: ['Trade Smarter In Australia With', 'Greenwood Finlore'],
-  lead: 'Greenwood Finlore is an AI powered trading platform for Bitcoin, Ethereum and 300+ markets. The engine scans exchanges around the clock, spots price gaps before most traders wake up and helps your capital grow season after season.',
-  trust: ['256-bit SSL encryption', 'AI driven market scanning', '24/7 Australian support'],
+  title: ['Trade Smarter With', 'Evitrap'],
+  lead: 'Evitrap is an AI powered trading platform for Bitcoin, Ethereum and 300+ markets. The engine scans exchanges around the clock, spots price gaps before most traders wake up and helps your capital grow season after season.',
+  trust: ['256-bit SSL encryption', 'AI driven market scanning', '24/7 global support'],
   formTitle: 'Open Your Free Account',
   formSubtitle:
     'Registration takes under two minutes. No card required, no obligation to deposit.',
@@ -34,16 +34,16 @@ export const HERO = {
 export const ABOUT_PAGE = {
   story: {
     kicker: 'Our story',
-    title: 'A Platform Grown From Australian Soil',
+    title: 'A Platform Grown From The Ground Up',
     paragraphs: [
-      'Greenwood Finlore began in Melbourne with two traders who were tired of the same problem: the tools built overseas never matched Australian hours, Australian regulation or the way Australians actually invest. So they planted their own.',
-      'Today Greenwood Finlore runs an AI driven engine that watches global markets around the clock, backed by real analysts in three timezones and a support desk that never closes. Your portfolio keeps growing while you get on with your day, and every morning opens with a clear report of what moved and why.',
+      'Evitrap began with two traders who were tired of the same problem: the tools available never matched real trading hours, real regulation or the way people actually invest. So they built their own.',
+      'Today Evitrap runs an AI driven engine that watches global markets around the clock, backed by real analysts in three timezones and a support desk that never closes. Your portfolio keeps growing while you get on with your day, and every morning opens with a clear report of what moved and why.',
     ],
-    facts: ['Founded 2020', 'Melbourne HQ', '300+ instruments', 'Analysts in 3 timezones'],
+    facts: ['Founded 2020', 'Global HQ', '300+ instruments', 'Analysts in 3 timezones'],
   },
   values: {
     kicker: 'What we stand for',
-    title: 'The Greenwood Rules',
+    title: 'Evitrap Rules',
     items: [
       {
         icon: 'shield',
@@ -68,7 +68,7 @@ export const ABOUT_PAGE = {
     ],
   },
   difference: {
-    kicker: 'The Greenwood difference',
+    kicker: 'Evitrap difference',
     title: 'Why Investors Stay',
     items: [
       {
@@ -80,8 +80,8 @@ export const ABOUT_PAGE = {
         text: 'Client funds sit in segregated accounts, and 98% of digital assets live in offline cold wallets. Nobody can reach them but you.',
       },
       {
-        title: 'Built For Australian Hours',
-        text: 'AUD onboarding, local funding rails and analysts who know when Sydney opens and when Perth closes.',
+        title: 'Built For Every Timezone',
+        text: 'Local-currency onboarding, regional funding rails and analysts who know when Tokyo opens and when New York closes.',
       },
     ],
   },
@@ -90,7 +90,7 @@ export const ABOUT_PAGE = {
 export const PRODUCT_PAGE = {
   hero: {
     title: 'One Platform, Every Market, Every Season',
-    lead: 'Charts, signals, portfolio tracking and a learning library in a single calm workspace, built so anyone in Australia can trade with confidence.',
+    lead: 'Charts, signals, portfolio tracking and a learning library in a single calm workspace, built so anyone, anywhere can trade with confidence.',
   },
   intro: {
     kicker: 'Built for you',
@@ -143,15 +143,15 @@ export const PRODUCT_PAGE = {
 
 export const STATS = [
   { value: '91%', label: 'AI signal accuracy' },
-  { value: '37,000+', label: 'Australian members' },
+  { value: '37,000+', label: 'members worldwide' },
   { value: '4.8/5', label: 'rating from 214 investors', hl: true },
   { value: '24/7', label: 'live human support' },
 ]
 
 export const ABOUT = {
   kicker: 'Your gateway',
-  title: 'One Platform, Rooted In Australian Markets',
-  text: 'Greenwood Finlore connects Australian investors to the world of cryptocurrencies through one secure account. The AI engine reads market data from dozens of sources, finds opportunities and hands you a clear, simple view of what to do next. No jargon, no noise, just a platform built to help your portfolio grow.',
+  title: 'One Platform, Rooted In Global Markets',
+  text: 'Evitrap connects investors to the world of cryptocurrencies through one secure account. The AI engine reads market data from dozens of sources, finds opportunities and hands you a clear, simple view of what to do next. No jargon, no noise, just a platform built to help your portfolio grow.',
   points: [
     'AI assisted signals, day and night',
     'Beginner friendly. No trading experience required',
@@ -193,7 +193,7 @@ export const ASSETS = {
 }
 
 export const STEPS = {
-  kicker: 'How Greenwood Finlore works',
+  kicker: 'How Evitrap works',
   title: 'Three Steps From Sign Up To Your First Signal',
   steps: [
     {
@@ -238,8 +238,8 @@ export const STEPS = {
 
 export const JOIN = {
   kicker: 'Join the canopy',
-  title: 'Step Into The Greenwood',
-  text: 'Free registration, a dedicated account manager and the full platform to explore before you deposit a single dollar. Australian investors are planting roots here every day.',
+  title: 'Step Into Evitrap',
+  text: 'Free registration, a dedicated account manager and the full platform to explore before you deposit a single dollar. Investors worldwide are planting roots here every day.',
   points: [
     'Free registration. No card required',
     'AI signals with a 91% accuracy rate',
@@ -263,11 +263,11 @@ export const CALCULATOR = {
 export const FEATURES = {
   kicker: 'What is in the grove',
   title: 'The Tools Growing With Your Portfolio',
-  text: 'Seven reasons Australian investors choose Greenwood Finlore.',
+  text: 'Seven reasons investors worldwide choose Evitrap.',
   items: [
     {
       icon: 'bot',
-      title: 'The Greenwood Engine',
+      title: 'Evitrap Engine',
       text: 'AI scans global markets around the clock and surfaces signals with a 91% accuracy rate. The engine never sleeps and never rushes you.',
       wide: true,
     },
@@ -309,42 +309,42 @@ export const RATING = { score: '4.8', stars: 5, meta: 'based on 214 reviews' }
 
 export const TESTIMONIALS = {
   kicker: 'Field notes',
-  title: 'What Australian Investors Say',
-  text: 'A few notes from traders who put down roots with Greenwood Finlore.',
+  title: 'What Investors Say',
+  text: 'A few notes from traders who put down roots with Evitrap.',
   items: [
     {
       name: 'Ellie P.',
-      place: 'Sunshine Coast, Australia',
+      place: 'Austin, USA',
       text: 'I signed up with a small deposit and zero experience. The learning library got me started and the signals did the rest. A year later my portfolio is bigger than I planned and I still sleep well.',
       stars: 5,
     },
     {
       name: 'Nathan C.',
-      place: 'Albury, Australia',
+      place: 'Manchester, UK',
       text: 'The engine spotted a price gap on a weekend I would never have noticed. That one trade paid for the trip my family had been saving for.',
       stars: 5,
     },
     {
       name: 'Priya S.',
-      place: 'Wagga Wagga, Australia',
+      place: 'Singapore',
       text: 'Copy trading was the turning point for me. I mirror two experienced investors, check the ledger over coffee and get on with my day.',
       stars: 5,
     },
     {
       name: 'Blake R.',
-      place: 'Rockhampton, Australia',
+      place: 'Toronto, Canada',
       text: 'I asked the support team about withdrawing at 9pm on a Sunday. A real person answered in minutes and the money arrived two days later.',
       stars: 4,
     },
     {
       name: 'Megan T.',
-      place: 'Bundaberg, Australia',
+      place: 'Dubai, UAE',
       text: 'Security was my first question. Cold storage, two-factor on everything and segregated accounts. That was all I needed to hear.',
       stars: 5,
     },
     {
       name: 'Jordan K.',
-      place: 'Coffs Harbour, Australia',
+      place: 'Berlin, Germany',
       text: 'Started with $250 and the free courses. Eight months in I understand the market better than I ever did reading forums.',
       stars: 5,
     },
@@ -354,7 +354,7 @@ export const TESTIMONIALS = {
 export const SECURITY = {
   kicker: 'Custody',
   title: 'Your Assets Stay Safe Under The Canopy',
-  text: 'Greenwood Finlore protects your money and your data with the same standards global banks use, every minute of every day.',
+  text: 'Evitrap protects your money and your data with the same standards global banks use, every minute of every day.',
   bigStat: '98%',
   bigStatLabel: 'of digital assets held in offline cold wallets with no internet connection',
   items: [
@@ -382,15 +382,15 @@ export const SECURITY = {
 }
 
 export const FINAL_CTA = {
-  title: 'Put Down Roots With Greenwood Finlore',
+  title: 'Put Down Roots With Evitrap',
   text: 'Create your free account today and let the engine get to work. Your portfolio keeps growing season after season.',
   trust: '256-bit SSL encryption · Free registration · Withdraw anytime',
 }
 
 export const FAQS = [
   {
-    q: 'What Exactly Is Greenwood Finlore?',
-    a: 'Greenwood Finlore is an AI driven trading platform for Australian investors. It connects you to Bitcoin, Ethereum and 300+ global markets through one secure account, with signals, copy trading and learning tools included.',
+    q: 'What Exactly Is Evitrap?',
+    a: 'Evitrap is an AI driven trading platform for investors worldwide. It connects you to Bitcoin, Ethereum and 300+ global markets through one secure account, with signals, copy trading and learning tools included.',
   },
   {
     q: 'How Does The AI Find Opportunities?',
@@ -416,17 +416,17 @@ export const FAQS = [
 
 export const FOOTER = {
   blurb:
-    'Greenwood Finlore is an AI driven multi-asset trading platform offering cryptocurrencies, equities, forex and more, with 256-bit encryption and 98% cold storage.',
+    'Evitrap is an AI driven multi-asset trading platform offering cryptocurrencies, equities, forex and more, with 256-bit encryption and 98% cold storage.',
   navTitle: 'Company',
   legalTitle: 'Legal',
   contactTitle: 'Contact',
   contact: [
     { icon: 'mail', text: SUPPORT_EMAIL },
     { icon: 'clock', text: 'Support 24/7' },
-    { icon: 'globe', text: 'Now serving Australia' },
+    { icon: 'globe', text: 'Serving traders worldwide' },
   ],
   risk: [
-    'High Risk Warning: Trading cryptocurrencies, forex, CFDs and other leveraged instruments involves significant risk of loss and is not suitable for every investor. The value of digital assets can be highly volatile, and you may lose more than your initial investment. Past performance and AI projections are not indicative of future results. You should carefully consider your objectives, level of experience and risk appetite before trading, and never trade with funds you cannot afford to lose. Greenwood Finlore does not provide financial advice and is not authorised to do so. Nothing on this website constitutes a solicitation, recommendation or offer to buy or sell any financial instrument. Consult an independent financial advisor if you have any doubts. Accuracy figures, earnings projections and testimonials are illustrative marketing material, not guarantees.',
+    'High Risk Warning: Trading cryptocurrencies, forex, CFDs and other leveraged instruments involves significant risk of loss and is not suitable for every investor. The value of digital assets can be highly volatile, and you may lose more than your initial investment. Past performance and AI projections are not indicative of future results. You should carefully consider your objectives, level of experience and risk appetite before trading, and never trade with funds you cannot afford to lose. Evitrap does not provide financial advice and is not authorised to do so. Nothing on this website constitutes a solicitation, recommendation or offer to buy or sell any financial instrument. Consult an independent financial advisor if you have any doubts. Accuracy figures, earnings projections and testimonials are illustrative marketing material, not guarantees.',
     'Trading services described on this website may not be available in all jurisdictions. It is your responsibility to ensure that your use of the platform complies with the laws and regulations applicable in your country of residence.',
   ],
   legalLinks: [
@@ -434,5 +434,5 @@ export const FOOTER = {
     { label: 'Terms of Use', to: '/terms' },
     { label: 'Risk Disclosure', to: '/risk-disclosure' },
   ],
-  copyright: 'Copyright 2026 © Greenwood Finlore. All rights reserved.',
+  copyright: 'Copyright 2026 © Evitrap. All rights reserved.',
 }

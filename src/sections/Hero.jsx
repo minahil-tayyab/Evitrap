@@ -21,7 +21,7 @@ export default function Hero() {
             <p className="hero__lead">{HERO.lead}</p>
 
             <div className="hero__cta">
-              <a className="btn btn--evergreen btn--lg" href="#join">
+              <a className="btn btn--teal btn--lg" href="#join">
                 Start Trading Today
               </a>
               <a className="btn btn--outline btn--lg" href="#how">

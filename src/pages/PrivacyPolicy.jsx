@@ -6,10 +6,10 @@ import { SITE_URL, SUPPORT_EMAIL } from '../data/content'
 
 export default function PrivacyPolicy() {
   useMeta({
-    title: 'Privacy Policy - Greenwood Finlore',
+    title: 'Privacy Policy - Evitrap',
     description:
-      'Read the Greenwood Finlore Privacy Policy to understand how your personal data is collected, used and protected.',
-    keywords: 'Greenwood Finlore privacy policy, trading platform data protection Australia',
+      'Read the Evitrap Privacy Policy to understand how your personal data is collected, used and protected.',
+    keywords: 'Evitrap privacy policy, trading platform data protection',
     canonical: `${SITE_URL}privacy`,
   })
 
@@ -19,8 +19,8 @@ export default function PrivacyPolicy() {
 
       <h2>1. Introduction</h2>
       <p>
-        This Privacy Policy explains how Greenwood Finlore collects, uses, stores and protects
-        your personal information when you use greenwoodfinlore-au.com and its related services.
+        This Privacy Policy explains how Evitrap collects, uses, stores and protects
+        your personal information when you use evitrapai.net and its related services.
         By using the platform you agree to the practices described here.
       </p>
 

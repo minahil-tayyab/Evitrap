@@ -61,7 +61,7 @@ export default function LiveChart({
           height: 360,
           layout: {
             background: { type: 'solid', color: 'transparent' },
-            textColor: '#5f705f',
+            textColor: '#5a6a6a',
             fontFamily: 'Inter, system-ui, sans-serif',
           },
           grid: {
@@ -79,9 +79,9 @@ export default function LiveChart({
 
         if (mode === 'area') {
           const series = chart.addSeries(AreaSeries, {
-            lineColor: '#1f8a58',
-            topColor: 'rgba(31, 138, 88, 0.25)',
-            bottomColor: 'rgba(31, 138, 88, 0)',
+            lineColor: '#14b8a6',
+            topColor: 'rgba(15, 118, 110, 0.25)',
+            bottomColor: 'rgba(15, 118, 110, 0)',
             lineWidth: 2,
           })
           series.setData(
@@ -92,11 +92,11 @@ export default function LiveChart({
           )
         } else {
           const series = chart.addSeries(CandlestickSeries, {
-            upColor: '#156344',
+            upColor: '#0f766e',
             downColor: '#b5472f',
-            borderUpColor: '#156344',
+            borderUpColor: '#0f766e',
             borderDownColor: '#b5472f',
-            wickUpColor: '#156344',
+            wickUpColor: '#0f766e',
             wickDownColor: '#b5472f',
           })
           series.setData(

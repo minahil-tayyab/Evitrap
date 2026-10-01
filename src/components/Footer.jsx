@@ -48,7 +48,7 @@ export default function Footer() {
               </li>
               <li>
                 <Icon name="globe" size={17} />
-                <span>Now available in Australia</span>
+                <span>Available worldwide</span>
               </li>
             </ul>
           </div>

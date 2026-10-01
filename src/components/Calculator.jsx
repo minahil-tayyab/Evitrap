@@ -8,9 +8,9 @@ const STEP = 250
 const MONTHLY_RATE = 0.072 // illustrative - matches the "7.2%" projection claim
 const MONTHS = 12
 
-const money = new Intl.NumberFormat('en-AU', {
+const money = new Intl.NumberFormat('en-US', {
   style: 'currency',
-  currency: 'AUD',
+  currency: 'USD',
   maximumFractionDigits: 0,
 })
 

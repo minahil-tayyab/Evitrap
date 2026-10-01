@@ -6,10 +6,10 @@ import { SITE_URL, FAQS } from '../data/content'
 
 export default function Faqs() {
   useMeta({
-    title: 'FAQs - Frequently Asked Questions About Greenwood Finlore',
+    title: 'FAQs - Frequently Asked Questions About Evitrap',
     description:
-      'Answers to common Greenwood Finlore questions: account setup, security, assets, deposits and withdrawals. Create your free account today.',
-    keywords: 'Greenwood Finlore FAQ, crypto trading questions, how to trade crypto Australia, Greenwood Finlore account help',
+      'Answers to common Evitrap questions: account setup, security, assets, deposits and withdrawals. Create your free account today.',
+    keywords: 'Evitrap FAQ, crypto trading questions, how to trade crypto, Evitrap account help',
     canonical: `${SITE_URL}faq`,
   })
 
@@ -26,7 +26,7 @@ export default function Faqs() {
             <h1 data-reveal style={{ fontSize: 'clamp(32px, 4vw, 48px)', margin: '14px 0 18px' }}>
               Frequently Asked Questions
             </h1>
-            <p data-reveal>Everything you need to know about trading with Greenwood Finlore.</p>
+            <p data-reveal>Everything you need to know about trading with Evitrap.</p>
           </div>
           <div data-reveal>
             <FaqList />

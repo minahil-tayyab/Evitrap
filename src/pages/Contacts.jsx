@@ -21,16 +21,16 @@ const CONTACT_ROWS = [
   {
     icon: 'globe',
     title: 'Availability',
-    text: 'Greenwood Finlore is now available in Australia, with more regions coming soon.',
+    text: 'Evitrap is available worldwide, with support around the clock.',
   },
 ]
 
 export default function Contacts() {
   useMeta({
-    title: 'Contact Us - Get in Touch with Greenwood Finlore',
+    title: 'Contact Us - Get in Touch with Evitrap',
     description:
-      'Contact the Greenwood Finlore team. Support is available 24/7 by email, with a dedicated account manager for every client.',
-    keywords: 'contact Greenwood Finlore, crypto trading support Australia, Greenwood Finlore help, 24/7 trading support',
+      'Contact the Evitrap team. Support is available 24/7 by email, with a dedicated account manager for every client.',
+    keywords: 'contact Evitrap, crypto trading support, Evitrap help, 24/7 trading support',
     canonical: `${SITE_URL}contact-us`,
   })
 
@@ -41,7 +41,7 @@ export default function Contacts() {
         <div className="container">
           <h1 data-reveal>Contact Us</h1>
           <p data-reveal>
-            Questions about your account, deposits or trading? The Greenwood Finlore team is here
+            Questions about your account, deposits or trading? The Evitrap team is here
             for you around the clock.
           </p>
         </div>

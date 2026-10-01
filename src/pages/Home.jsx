@@ -32,11 +32,11 @@ function BelowTheFold() {
 
 export default function Home() {
   useMeta({
-    title: 'Greenwood Finlore - AI Powered Trading Platform | Australia',
+    title: 'Evitrap - AI Powered Trading Platform for Everyone',
     description:
-      'Greenwood Finlore is an AI powered trading platform for Bitcoin, Ethereum and 300+ markets. Trade smarter in Australia. Join free today.',
+      'Evitrap is an AI powered trading platform for Bitcoin, Ethereum and 300+ markets. Trade smarter. Join free today.',
     keywords:
-      'Greenwood Finlore, AI trading platform, crypto trading Australia, buy Bitcoin Australia, Ethereum trading, automated trading Australia',
+      'Evitrap, AI trading platform, crypto trading, buy Bitcoin, Ethereum trading, automated trading',
     canonical: SITE_URL,
   })
 

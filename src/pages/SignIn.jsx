@@ -5,10 +5,10 @@ import { SITE_URL } from '../data/content'
 
 export default function SignIn() {
   useMeta({
-    title: 'Sign In - Access Your Greenwood Finlore Account',
+    title: 'Sign In - Access Your Evitrap Account',
     description:
-      'Sign in to your Greenwood Finlore account to view your portfolio, signals and account settings. Support is available 24/7.',
-    keywords: 'Greenwood Finlore sign in, trading account login Australia, crypto platform login',
+      'Sign in to your Evitrap account to view your portfolio, signals and account settings. Support is available 24/7.',
+    keywords: 'Evitrap sign in, trading account login, crypto platform login',
     canonical: `${SITE_URL}sign-in`,
   })
 
@@ -21,7 +21,7 @@ export default function SignIn() {
           </span>
           <h1>Sign In</h1>
           <p>
-            Account activation is handled by our team after registration. New to Greenwood Finlore?{' '}
+            Account activation is handled by our team after registration. New to Evitrap?{' '}
             <Link to="/sign-up">Create a free account</Link>.
           </p>
           <form onSubmit={(e) => e.preventDefault()}>
@@ -45,7 +45,7 @@ export default function SignIn() {
                 required
               />
             </label>
-            <button className="btn btn--evergreen btn--block" type="submit">
+            <button className="btn btn--teal btn--block" type="submit">
               Sign In
             </button>
             <p className="auth-card__note">

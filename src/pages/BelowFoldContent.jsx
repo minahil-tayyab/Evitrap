@@ -5,7 +5,7 @@
 import { useEffect, useState } from 'react'
 import About from '../sections/About'
 import HowItWorks from '../sections/HowItWorks'
-import ForestBand from '../sections/ForestBand'
+import TealBand from '../sections/TealBand'
 import Assets from '../sections/Assets'
 import Features from '../sections/Features'
 import Security from '../sections/Security'
@@ -36,7 +36,7 @@ export default function BelowFoldContent() {
     <>
       <About />
       <HowItWorks />
-      <ForestBand />
+      <TealBand />
       <Assets />
       <Features />
       <Security />

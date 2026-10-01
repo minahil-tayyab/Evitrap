@@ -26,7 +26,7 @@ export default function Header() {
         </nav>
 
         <div className="site-header__actions">
-          <Link className="btn btn--evergreen" to="/sign-up" onClick={() => setOpen(false)}>
+          <Link className="btn btn--teal" to="/sign-up" onClick={() => setOpen(false)}>
             Sign Up
           </Link>
           <button
@@ -48,7 +48,7 @@ export default function Header() {
           </Link>
         ))}
         <div className="mobile-menu__actions">
-          <Link className="btn btn--evergreen btn--block" to="/sign-up" onClick={() => setOpen(false)}>
+          <Link className="btn btn--teal btn--block" to="/sign-up" onClick={() => setOpen(false)}>
             Sign Up
           </Link>
         </div>

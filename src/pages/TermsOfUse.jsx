@@ -6,10 +6,10 @@ import { SITE_URL, SUPPORT_EMAIL } from '../data/content'
 
 export default function TermsOfUse() {
   useMeta({
-    title: 'Terms of Use - Greenwood Finlore',
+    title: 'Terms of Use - Evitrap',
     description:
-      'Read the Greenwood Finlore Terms of Use governing access to the website and trading platform.',
-    keywords: 'Greenwood Finlore terms of use, trading platform terms Australia',
+      'Read the Evitrap Terms of Use governing access to the website and trading platform.',
+    keywords: 'Evitrap terms of use, trading platform terms',
     canonical: `${SITE_URL}terms`,
   })
 
@@ -19,7 +19,7 @@ export default function TermsOfUse() {
 
       <h2>1. Acceptance Of These Terms</h2>
       <p>
-        By accessing or using greenwoodfinlore-au.com you agree to be bound by these Terms of Use.
+        By accessing or using evitrapai.net you agree to be bound by these Terms of Use.
         If you do not agree with any part of these terms, please do not use the website or the
         platform.
       </p>
@@ -51,7 +51,7 @@ export default function TermsOfUse() {
       <h2>5. Intellectual Property</h2>
       <p>
         All content on this website, including text, graphics, logos and software, is the
-        property of Greenwood Finlore or its licensors and is protected by applicable
+        property of Evitrap or its licensors and is protected by applicable
         intellectual property laws. You may not reproduce or distribute it without written
         permission.
       </p>
@@ -72,7 +72,7 @@ export default function TermsOfUse() {
 
       <h2>8. Limitation Of Liability</h2>
       <p>
-        To the maximum extent permitted by law, Greenwood Finlore is not liable for any direct,
+        To the maximum extent permitted by law, Evitrap is not liable for any direct,
         indirect, incidental or consequential losses arising from your use of the website or
         platform, including trading losses, service interruptions or reliance on website content.
       </p>

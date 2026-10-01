@@ -43,11 +43,11 @@ export function MiniMarketArt({ className }) {
   ]
   return (
     <svg className={className} viewBox="0 0 520 120" role="img" aria-hidden="true">
-      <line x1="0" y1="104" x2="520" y2="104" stroke="#e3e9e1" strokeWidth="1.5" />
+      <line x1="0" y1="104" x2="520" y2="104" stroke="#dbe4e4" strokeWidth="1.5" />
       {candles.map((c) => {
         const bodyTop = Math.min(c.o, c.c)
         const bodyHeight = Math.max(6, Math.abs(c.o - c.c))
-        const color = c.up ? '#156344' : '#b5472f'
+        const color = c.up ? '#0f766e' : '#b5472f'
         return (
           <g key={c.x}>
             <line x1={c.x} y1={c.hi} x2={c.x} y2={c.lo} stroke={color} strokeWidth="2" />
@@ -67,7 +67,7 @@ export function MiniMarketArt({ className }) {
       <path
         d="M30 66 C 120 60, 160 52, 255 62 S 400 20, 435 14"
         fill="none"
-        stroke="#c9a24a"
+        stroke="#33474a"
         strokeWidth="2.5"
         strokeDasharray="6 4"
         strokeLinecap="round"

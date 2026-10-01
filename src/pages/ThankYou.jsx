@@ -5,9 +5,9 @@ import { SITE_URL } from '../data/content'
 
 export default function ThankYou() {
   useMeta({
-    title: 'Thank You - Greenwood Finlore Registration Received',
+    title: 'Thank You - Evitrap Registration Received',
     description:
-      'Your Greenwood Finlore registration has been received. Our team will contact you shortly to activate your free account.',
+      'Your Evitrap registration has been received. Our team will contact you shortly to activate your free account.',
     canonical: `${SITE_URL}thank-you`,
     robots: 'noindex, follow',
   })
@@ -24,7 +24,7 @@ export default function ThankYou() {
           shortly to activate your account and walk you through your first trade.
         </p>
         <div style={{ display: 'flex', gap: 14, justifyContent: 'center', flexWrap: 'wrap' }}>
-          <Link className="btn btn--evergreen" to="/">
+          <Link className="btn btn--teal" to="/">
             Back to home
           </Link>
           <Link className="btn btn--outline" to="/faq">

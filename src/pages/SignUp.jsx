@@ -12,10 +12,10 @@ const POINTS = [
 
 export default function SignUp() {
   useMeta({
-    title: 'Sign Up - Create Your Free Greenwood Finlore Account',
+    title: 'Sign Up - Create Your Free Evitrap Account',
     description:
-      'Create your free Greenwood Finlore account in under two minutes and start trading Bitcoin, Ethereum and 300+ assets with AI insights.',
-    keywords: 'Greenwood Finlore sign up, open trading account Australia, crypto account registration, Greenwood Finlore registration',
+      'Create your free Evitrap account in under two minutes and start trading Bitcoin, Ethereum and 300+ assets with AI insights.',
+    keywords: 'Evitrap sign up, open trading account, crypto account registration, Evitrap registration',
     canonical: `${SITE_URL}sign-up`,
   })
 
@@ -25,7 +25,7 @@ export default function SignUp() {
         <div className="join-grid" style={{ alignItems: 'center' }}>
           <div className="join__copy">
             <span className="kicker kicker--chip" data-reveal>
-              Join Greenwood Finlore
+              Join Evitrap
             </span>
             <h1 data-reveal style={{ fontSize: 'clamp(30px, 3.6vw, 44px)', margin: '14px 0 20px' }}>
               Create Your Free Account Today
