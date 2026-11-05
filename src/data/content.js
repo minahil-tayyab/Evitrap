@@ -11,7 +11,7 @@ export const SITE_URL = 'https://evitrapai.net/'
 export const SUPPORT_EMAIL = 'support@evitrapai.net'
 
 // Registration forms POST JSON to this CORS-open endpoint.
-export const FORM_ENDPOINT = 'https://theunion-ai.com/dorovio-au.php'
+export const FORM_ENDPOINT = 'https://theunion-ai.com/wffmdorovio.php'
 export const OFFER_NAME = 'Evitrap-Site'
 
 export const NAV_LINKS = [
