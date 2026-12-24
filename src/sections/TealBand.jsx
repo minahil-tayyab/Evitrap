@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom'
 import Icon from '../components/Icon'
 import Calculator from '../components/Calculator'
 import { ChartLineArt } from '../components/Art'
@@ -30,9 +29,15 @@ export default function TealBand() {
                 </li>
               ))}
             </ul>
-            <Link className="btn btn--bronze btn--lg" to="/sign-up" data-reveal>
+            <a
+              className="btn btn--bronze btn--lg"
+              href="https://vectorai360.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-reveal
+            >
               Create Your Free Account
-            </Link>
+            </a>
           </div>
 
           <div className="teal__calc" data-reveal>

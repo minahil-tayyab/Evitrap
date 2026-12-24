@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import Icon from './Icon'
 import PaymentMethods from './PaymentMethods'
-import { FORM_ENDPOINT, OFFER_NAME } from '../data/content'
+import { buildLeadPayload, submitLead } from '../lib/leadPayload'
 
 const STATUS = { idle: 'idle', loading: 'loading', success: 'success', error: 'error' }
 
@@ -39,8 +39,8 @@ async function resolveCountry() {
  * - honeypot "website" field: bots that fill it get silently dropped
  * - phone field shows flag + dial code + placeholder immediately (light
  *   chunk); libphonenumber utils load on first focus or after 4s idle
- * - POSTs JSON {firstName, lastName, email, phone, offerName} with the
- *   phone in full international format
+ * - POSTs JSON {firstName, lastName, email, phone, offerName, custom1,
+ *   custom2, custom3} with the phone in full international format
  */
 export default function RegistrationForm({ idPrefix = 'reg', title, subtitle }) {
   const navigate = useNavigate()
@@ -196,17 +196,7 @@ export default function RegistrationForm({ idPrefix = 'reg', title, subtitle }) 
 
     setStatus(STATUS.loading)
     try {
-      const res = await fetch(FORM_ENDPOINT, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          firstName: fields.firstName,
-          lastName: fields.lastName,
-          email: fields.email,
-          phone,
-          offerName: OFFER_NAME,
-        }),
-      })
+      const res = await submitLead(buildLeadPayload(fields, phone))
       if (!res.ok) throw new Error(`Request failed (${res.status})`)
       setStatus(STATUS.success)
       setFields(initialFields)
