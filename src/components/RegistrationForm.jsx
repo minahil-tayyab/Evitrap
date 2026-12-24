@@ -84,6 +84,10 @@ export default function RegistrationForm({ idPrefix = 'reg', title, subtitle }) 
             separateDialCode: true,
             placeholderNumberPolicy: 'AGGRESSIVE', // country-specific example placeholder
             placeholderNumberType: 'MOBILE',
+            // Always render the country list as a dropdown anchored below
+            // (or above) the input. v29.5's AUTO mode switches to a
+            // fullscreen popup on small screens - not what this design wants.
+            countrySelectorMode: 'DROPDOWN',
           })
           itiRef.current = iti
           // Order the country selector as: flag → dial code → dropdown arrow.

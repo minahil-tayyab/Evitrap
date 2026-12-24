@@ -6,8 +6,18 @@ import { Link } from 'react-router-dom'
  * point - a small accent carried into the favicon and og-image.
  */
 export default function Logo({ light = false }) {
+  // Clicking the logo while already on the home page should scroll back
+  // to the top (route stays the same, so the router's scroll restore
+  // never fires). On other pages the normal navigation handles it.
+  const handleClick = (e) => {
+    if (window.location.pathname === '/') {
+      e.preventDefault()
+      window.scrollTo({ top: 0, behavior: 'smooth' })
+    }
+  }
+
   return (
-    <Link to="/" className={`logo${light ? ' logo--light' : ''}`} aria-label="Evitrap - home">
+    <Link to="/" onClick={handleClick} className={`logo${light ? ' logo--light' : ''}`} aria-label="Evitrap - home">
       <svg className="logo__mark" viewBox="0 0 36 36" role="img" aria-hidden="true">
         <rect x="1" y="1" width="34" height="34" rx="9" fill="#ffffff" stroke="#c2cfcf" />
         {/* E monogram */}
