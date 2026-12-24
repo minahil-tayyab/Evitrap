@@ -22,7 +22,7 @@
   --bronze: #a87b33;
   --bronze-light: #d4b678;
   --bronze-soft: rgba(168, 123, 51, 0.14);
-  --up: #0d9488;
+  --up: #0f766e; /* darker teal: 4.7:1 on the paper-deep ticker band */
   --down: #b5472f;
   --white: #ffffff;
 
@@ -760,7 +760,7 @@ section[id],
 }
 
 .stat-card--hl .stat-card__label {
-  color: rgba(244, 247, 238, 0.82);
+  color: rgba(244, 247, 238, 0.92); /* 4.7:1 on the teal card */
 }
 
 /* ---------- market ticker ---------- */
