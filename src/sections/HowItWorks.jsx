@@ -20,10 +20,12 @@ export default function HowItWorks() {
               data-reveal
               style={{ transitionDelay: `${i * 70}ms` }}
             >
-              <span className="step__num">0{i + 1}</span>
-              <span className="step__icon">
-                <Icon name={step.icon} size={24} strokeWidth={1.9} />
-              </span>
+              <div className="step__top">
+                <span className="step__icon">
+                  <Icon name={step.icon} size={24} strokeWidth={1.9} />
+                </span>
+                <span className="step__num">0{i + 1}</span>
+              </div>
               <h3>{step.title}</h3>
               <p>{step.text}</p>
             </div>

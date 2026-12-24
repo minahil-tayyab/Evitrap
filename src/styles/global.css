@@ -1010,19 +1010,25 @@ section[id],
   transform: translateY(-2px);
 }
 
-/* ghost step numeral behind the card content - bottom-right so it
-   never collides with the card heading */
+/* step numeral: small in-flow label (top row next to the icon, or
+   above the heading on cards without an icon). In-flow, so it can
+   never overlap card text or get clipped at a corner. */
 .step__num {
-  position: absolute;
-  bottom: -12px;
-  right: 8px;
-  font-size: 76px;
-  font-weight: 800;
-  line-height: 1;
-  letter-spacing: -0.04em;
-  color: rgba(15, 118, 110, 0.12);
-  pointer-events: none;
-  user-select: none;
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--teal-bright);
+}
+
+/* icon + numeral share the card's top row */
+.step__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
 }
 
 /* bronze flow chevron between step cards */
@@ -1079,12 +1085,8 @@ section[id],
   color: rgba(244, 247, 238, 0.72);
 }
 
-/* ghost (not chip) on the dark teal cards too - no solid box behind
-   the card text */
 .step__num--bronze {
-  border: none;
-  background: transparent;
-  color: rgba(212, 182, 120, 0.2);
+  color: var(--bronze-light);
 }
 
 /* compact feature strip under the steps */
