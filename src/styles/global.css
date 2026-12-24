@@ -571,6 +571,11 @@ section[id],
   color: var(--muted);
 }
 
+.form-consent a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .form-error {
   margin-bottom: 14px;
   padding: 12px 14px;
@@ -1780,7 +1785,7 @@ section[id],
 .site-footer {
   position: relative;
   background: var(--teal-dark);
-  color: rgba(244, 247, 238, 0.72);
+  color: rgba(244, 247, 238, 0.82);
   padding-top: 72px;
 }
 
@@ -1815,7 +1820,7 @@ section[id],
   margin-top: 18px;
   font-size: 14px;
   line-height: 1.7;
-  color: rgba(244, 247, 238, 0.62);
+  color: rgba(244, 247, 238, 0.8);
   max-width: 300px;
 }
 
@@ -1862,7 +1867,7 @@ section[id],
 .footer-risk p {
   font-size: 12.5px;
   line-height: 1.7;
-  color: rgba(244, 247, 238, 0.52);
+  color: rgba(244, 247, 238, 0.8);
 }
 
 .footer-bottom {
@@ -1874,7 +1879,7 @@ section[id],
   border-top: 1px solid rgba(244, 247, 238, 0.1);
   padding: 22px 0;
   font-size: 13px;
-  color: rgba(244, 247, 238, 0.5);
+  color: rgba(244, 247, 238, 0.78);
 }
 
 .footer-bottom__links {

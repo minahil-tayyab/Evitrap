@@ -18,7 +18,7 @@ export default function Testimonials() {
 
         <div className="rating-seal" data-reveal>
           <span className="rating-seal__score">{RATING.score}</span>
-          <span className="rating-seal__stars" aria-label={`${RATING.score} out of 5 stars`}>
+          <span className="rating-seal__stars" role="img" aria-label={`${RATING.score} out of 5 stars`}>
             {Array.from({ length: RATING.stars }).map((_, i) => (
               <Icon key={i} name="star" size={16} filled />
             ))}

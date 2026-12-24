@@ -118,7 +118,7 @@ export default function TestimonialsCarousel() {
                 <strong>{item.name}</strong>
                 <small>{item.place}</small>
               </span>
-              <span className="testimonial__stars" aria-label={`${item.stars} out of 5 stars`}>
+              <span className="testimonial__stars" role="img" aria-label={`${item.stars} out of 5 stars`}>
                 {Array.from({ length: item.stars }).map((_, j) => (
                   <Icon key={j} name="star" size={13} filled />
                 ))}
